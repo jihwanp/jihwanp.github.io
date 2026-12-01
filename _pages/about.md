@@ -48,6 +48,9 @@ I am currently exploring next-position opportunities. Please feel free to [get i
 
 <div class="selected-publications" markdown="1">
 
+* **<span class="venue-label">AAAI 2027</span> MuSe-HOI: Multimodal Scene Prompting for Efficient Zero-Shot Human-Object Interaction Detection**<br>
+  Taehoon Song, **Jihwan Park**, Jinyoung Kim, Seungmin Yun, Hyunwoo J. Kim
+
 * **<span class="venue-label">CVPR 2026</span> [RegFormer: Transferable Relational Grounding for Efficient Weakly-Supervised Human-Object Interaction Detection](https://arxiv.org/abs/2604.00507)** <a href="https://github.com/mlvlab/RegFormer" class="btn btn--inverse btn--small">Code</a> <span class="award-badge"><span aria-hidden="true">★</span> Compute Gold Star</span><br>
   **Jihwan Park**, Chanhyeong Yang, Jinyoung Park, Taehoon Song, Hyunwoo J. Kim
 

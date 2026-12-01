@@ -35,7 +35,7 @@ I am currently exploring next-position opportunities. Please feel free to [get i
 
 **2026**
 
-* **December** Two papers, *Hysteresis Parallel Decoding for Diffusion Large Language Models* and *MuSe-HOI: Multimodal Scene Prompting for Efficient Zero-Shot Human-Object Interaction Detection*, have been accepted to AAAI 2027.
+* **December** Two papers have been accepted to AAAI 2027.
 * **October** <span style="font-weight: 600; color: #2f6f6d;">New preprint (3D Reconstruction)</span>: [RLSplat: Resource-Linear Budget Control for Feed-forward 3D Gaussian Splatting](https://arxiv.org/abs/2610.27712v1) is now available on arXiv.
 * **September** <span style="font-weight: 600; color: #2f6f6d;">New preprint (Agent Skills)</span>: [Retrieval-Augmented Skill Optimization via Cross-Harness Adaptation](https://arxiv.org/abs/2609.38024) is now available on arXiv.
 * **May** <span style="font-weight: 600; color: #2f6f6d;">New preprint</span>: [Mitigating State Aliasing in Vision-Language-Action Models via Inverse Dynamics Learning](https://arxiv.org/abs/2605.29577) is now available on arXiv.

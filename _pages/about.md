@@ -7,20 +7,20 @@ redirect_from:
   - /about.html
 ---
 
-<div class="intro-label">EFFICIENT COMPUTER VISION · AGENT SKILLS &amp; HARNESSES · EMBODIED AI</div>
+<div class="intro-label">EFFICIENT COMPUTER VISION · SELF-IMPROVING AGENTS · ROBOTIC MANIPULATION</div>
 
 Hi, I am **Jihwan Park**, a Postdoctoral Researcher at [KAIST](https://www.kaist.ac.kr/) supervised by Prof. [Hyunwoo J. Kim](https://mlv.kaist.ac.kr/). I received my Ph.D. and B.S. in Computer Science from [Korea University](https://www.korea.edu/).
 
 My primary research focuses on data- and training-efficient learning for computer vision, particularly object detection and human-object interaction detection—with an emphasis on efficient and transferable learning for practical deployment, spanning weakly-supervised, zero-shot, and model-agnostic settings.
 
-My current research focuses on **agent skills and harnesses**, and their application to **embodied AI**, particularly **robotic manipulation**. I am interested in how reusable skills and the systems that support their execution can help build more capable and generalizable embodied agents.
+My current research focuses on **self-improving agents**, particularly how agents can acquire and refine reusable skills and how agent harnesses can support this process. I am exploring these ideas in **embodied AI**, especially **robotic manipulation**, with the goal of building agents that improve through experience and generalize across tasks.
 
 Currently, my research interests include:
 
 <ul class="research-topics">
-  <li>Data- and training-efficient computer vision</li>
-  <li>Agent skills and harnesses</li>
-  <li>Embodied AI and robotic manipulation</li>
+  <li>Efficient Computer Vision</li>
+  <li>Self-Improving Agents</li>
+  <li>Robotic Manipulation</li>
 </ul>
 
 <div class="contact-note" markdown="1">

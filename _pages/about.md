@@ -54,7 +54,7 @@ I am currently exploring next-position opportunities. Please feel free to [get i
 * **<span class="venue-label">CVPR 2026</span> [RegFormer: Transferable Relational Grounding for Efficient Weakly-Supervised Human-Object Interaction Detection](https://arxiv.org/abs/2604.00507)** <a href="https://github.com/mlvlab/RegFormer" class="btn btn--inverse btn--small">Code</a> <span class="award-badge"><span aria-hidden="true">★</span> Compute Gold Star</span><br>
   **Jihwan Park**, Chanhyeong Yang, Jinyoung Park, Taehoon Song, Hyunwoo J. Kim
 
-* **<span class="venue-label">AAAI 2026 Oral</span> [Transferable Model-agnostic Vision-Language Model Adaptation for Efficient Weak-to-Strong Generalization](https://arxiv.org/abs/2508.08604)** <a href="https://github.com/mlvlab/TransMiter" class="btn btn--inverse btn--small">Code</a><br>
+* **<span class="venue-label">AAAI 2026</span> [Transferable Model-agnostic Vision-Language Model Adaptation for Efficient Weak-to-Strong Generalization](https://arxiv.org/abs/2508.08604)** <a href="https://github.com/mlvlab/TransMiter" class="btn btn--inverse btn--small">Code</a> <span class="presentation-badge">Oral</span><br>
   **Jihwan Park**, Taehoon Song, Sanghyeok Lee, Miso Choi, Hyunwoo J. Kim
 
 * **<span class="venue-label">NeurIPS 2025</span> [Visual Diversity and Region-aware Prompt Learning for Zero-shot HOI Detection](https://arxiv.org/abs/2510.25094)** <a href="https://github.com/mlvlab/VDRP" class="btn btn--inverse btn--small">Code</a><br>

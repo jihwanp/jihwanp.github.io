@@ -1,0 +1,7 @@
+{% assign publication = include.publication %}
+{% if publication.award or publication.presentation %}
+  <p>
+    {% if publication.award %}<span class="award-badge"><span aria-hidden="true">★</span> {{ publication.award }}</span>{% endif %}
+    {% if publication.presentation %}<span class="presentation-badge">{{ publication.presentation | escape }}</span>{% endif %}
+  </p>
+{% endif %}

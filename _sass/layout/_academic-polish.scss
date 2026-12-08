@@ -99,7 +99,8 @@ body { padding-bottom: 0 !important; margin-bottom: 0 !important; }
   letter-spacing: 0.035em;
 }
 
-.award-badge {
+.award-badge,
+.presentation-badge {
   display: inline-block;
   padding: 0.2em 0.65em;
   border: 1px solid var(--academic-gold-text);

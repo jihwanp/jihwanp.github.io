@@ -4,7 +4,8 @@ collection: publications
 category: conferences
 permalink: /publication/2026-weak-to-strong-vlm-adaptation
 date: 2026-02-01
-venue: "AAAI Conference on Artificial Intelligence (AAAI), Oral"
+venue: "AAAI Conference on Artificial Intelligence (AAAI)"
+presentation: "Oral"
 link: "https://arxiv.org/abs/2508.08604"
 codeurl: "https://github.com/mlvlab/TransMiter"
 authors: "<strong>Jihwan Park</strong>, Taehoon Song, Sanghyeok Lee, Miso Choi, Hyunwoo J. Kim"

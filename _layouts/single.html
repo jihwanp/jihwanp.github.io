@@ -49,9 +49,7 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
-        {% if page.award %}
-          <p><span class="award-badge"><span aria-hidden="true">★</span> {{ page.award }}</span></p>
-        {% endif %}
+        {% include publication-badges.html publication=page %}
         {{ content }}
 
         {% if page.citation and page.paperurl and page.slidesurl and page.bibtexurl %}

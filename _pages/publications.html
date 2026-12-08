@@ -14,10 +14,10 @@ author_profile: true
 <!-- New style rendering if publication categories are defined -->
 {% if site.publication_category %}
   {% for category in site.publication_category %}
-    {% assign papers = site.publications | where: 'category', category[0] %}
+    {% assign papers = site.publications | where: 'category', category[0] | sort: 'date' %}
     {% if papers.size > 0 %}
       <h2>{{ category[1].title }}</h2><hr />
-      {% for post in papers reversed %}
+      {% for post in papers %}
         {% capture publication_label %}{{ category[1].prefix }}{{ forloop.index }}{% endcapture %}
         {% include archive-single.html publication_label=publication_label %}
       {% endfor %}

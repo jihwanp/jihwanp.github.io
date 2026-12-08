@@ -83,8 +83,8 @@ See the [Publications](/publications/) page for the full list.
 
 * **Postdoctoral Researcher**, KAIST<br>
   Daejeon, South Korea<br>
-  March 2026 - Present<br>
-  InnoCORE Postdoctoral Fellowship, funded by Korea’s Ministry of Science and ICT (MSIT)
+  March 2026 - April 2027 (expected)<br>
+  InnoCORE Postdoctoral Fellowship
 
 * **Research Assistant**, Korea University<br>
   Seoul, South Korea<br>

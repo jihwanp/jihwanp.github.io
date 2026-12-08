@@ -16,9 +16,9 @@ Dense prediction for real-world vision systems, object detection, human-object i
 ## Appointment
 
 * **Postdoctoral Researcher**, KAIST  
-  March 2026 - Present  
+  March 2026 - April 2027 (expected)<br>
   Daejeon, South Korea  
-  InnoCORE Postdoctoral Fellowship, funded by Korea’s Ministry of Science and ICT (MSIT)
+  InnoCORE Postdoctoral Fellowship
 
 * **Research Assistant**, Korea University  
   September 2022 - June 2023  

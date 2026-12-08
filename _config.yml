@@ -86,7 +86,7 @@ author:
 publication_category:
   conferences:
     title: 'Conference Papers'
-    prefix: 'c'
+    prefix: 'C'
   manuscripts:
     title: 'Journal Articles'
     prefix: 'J'

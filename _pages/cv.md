@@ -18,7 +18,7 @@ Dense prediction for real-world vision systems, object detection, human-object i
 * **Postdoctoral Researcher**, KAIST  
   March 2026 - Present  
   Daejeon, South Korea  
-  Supervised by Hyunwoo J. Kim
+  InnoCORE Postdoctoral Fellowship, funded by Korea’s Ministry of Science and ICT (MSIT)
 
 * **Research Assistant**, Korea University  
   September 2022 - June 2023  

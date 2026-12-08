@@ -82,14 +82,20 @@ author:
   youtube          : # Username
   zhihu            : # Username
 
-# Publication Category - The following the list of publication categories and their headings
+# Publication categories, headings, and title prefixes
 publication_category:
   conferences:
     title: 'Conference Papers'
+    prefix: 'c'
   manuscripts:
     title: 'Journal Articles'
+    prefix: 'J'
+  preprints:
+    title: 'Preprints'
+    prefix: 'P'
   underreview:
     title: 'Under Review'
+    prefix: 'U'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews

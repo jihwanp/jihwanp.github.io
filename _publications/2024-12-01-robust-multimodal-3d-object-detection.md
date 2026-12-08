@@ -1,7 +1,7 @@
 ---
 title: "Robust Multimodal 3D Object Detection via Modality-Agnostic Decoding and Proximity-based Modality Ensemble"
 collection: publications
-category: underreview
+category: preprints
 permalink: /publication/2024-robust-multimodal-3d-object-detection
 date: 2024-12-01
 venue: "arXiv"

@@ -17,8 +17,8 @@ author_profile: true
     {% assign papers = site.publications | where: 'category', category[0] | sort: 'date' %}
     {% if papers.size > 0 %}
       <h2>{{ category[1].title }}</h2><hr />
-      {% for post in papers %}
-        {% capture publication_label %}{{ category[1].prefix }}{{ forloop.index }}{% endcapture %}
+      {% for post in papers reversed %}
+        {% capture publication_label %}{{ category[1].prefix }}{{ forloop.rindex }}{% endcapture %}
         {% include archive-single.html publication_label=publication_label %}
       {% endfor %}
     {% endif %}

@@ -7,6 +7,8 @@
   --academic-soft: #f3f8f7;
   --academic-gold-bg: #fff7df;
   --academic-gold-text: #805900;
+  --academic-crimson-bg: #fff0f3;
+  --academic-crimson-text: #a4143b;
 }
 
 html[data-theme="dark"] {
@@ -17,6 +19,8 @@ html[data-theme="dark"] {
   --academic-soft: #354543;
   --academic-gold-bg: #4b4024;
   --academic-gold-text: #f5d37a;
+  --academic-crimson-bg: #4a2432;
+  --academic-crimson-text: #ff9ab3;
 }
 
 .page__title { letter-spacing: -0.035em; }
@@ -103,14 +107,22 @@ body { padding-bottom: 0 !important; margin-bottom: 0 !important; }
 .presentation-badge {
   display: inline-block;
   padding: 0.2em 0.65em;
-  border: 1px solid var(--academic-gold-text);
+  border: 1px solid currentColor;
   border-radius: 5px;
-  background: var(--academic-gold-bg);
-  color: var(--academic-gold-text);
   font-size: 0.75em;
   font-weight: 600;
   line-height: 1.6;
   vertical-align: middle;
+}
+
+.award-badge {
+  background: var(--academic-gold-bg);
+  color: var(--academic-gold-text);
+}
+
+.presentation-badge {
+  background: var(--academic-crimson-bg);
+  color: var(--academic-crimson-text);
 }
 
 .btn--inverse {

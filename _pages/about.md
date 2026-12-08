@@ -40,7 +40,7 @@ I am currently exploring next-position opportunities. Please feel free to [get i
 * **September** <span style="font-weight: 600; color: #2f6f6d;">New preprint (Agent Skills)</span>: [Retrieval-Augmented Skill Optimization via Cross-Harness Adaptation](https://arxiv.org/abs/2609.38024) is now available on arXiv.
 * **May** <span style="font-weight: 600; color: #2f6f6d;">New preprint</span>: [Mitigating State Aliasing in Vision-Language-Action Models via Inverse Dynamics Learning](https://arxiv.org/abs/2605.29577) is now available on arXiv.
 * **March** [RegFormer](https://arxiv.org/abs/2604.00507) has been accepted to CVPR 2026.
-* **January** [TransMiter](https://arxiv.org/abs/2508.08604) will be presented as an oral at AAAI 2026.
+* **January** [TransMiter](https://arxiv.org/abs/2508.08604) at AAAI 2026 <span class="presentation-badge">Oral</span>
 
 </div>
 

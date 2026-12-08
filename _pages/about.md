@@ -9,7 +9,7 @@ redirect_from:
 
 <div class="intro-label">EFFICIENT COMPUTER VISION · SELF-IMPROVING AGENTS · ROBOTIC MANIPULATION</div>
 
-Hi, I am **Jihwan Park**, a Postdoctoral Researcher at [KAIST](https://www.kaist.ac.kr/) supported by an **InnoCORE Postdoctoral Fellowship**. I received my Ph.D. and B.S. in Computer Science from [Korea University](https://www.korea.edu/).
+Hi, I am **Jihwan Park**, a Postdoctoral Researcher at [KAIST](https://www.kaist.ac.kr/) supported by an **InnoCORE Postdoctoral Fellowship**. I received my Ph.D. in Computer Science from [Korea University](https://www.korea.edu/), where I was supervised by Prof. [Hyunwoo J. Kim](https://mlv.kaist.ac.kr/). I also earned my B.S. in Computer Science there.
 
 My primary research focuses on data- and training-efficient learning for computer vision, particularly object detection and human-object interaction detection—with an emphasis on efficient and transferable learning for practical deployment, spanning weakly-supervised, zero-shot, and model-agnostic settings.
 

@@ -49,6 +49,9 @@ I am currently exploring next-position opportunities. Please feel free to [get i
 
 <div class="selected-publications" markdown="1">
 
+* **<span class="venue-label">ICLR 2027</span> [Retrieval-Augmented Skill Optimization via Cross-Harness Adaptation](https://arxiv.org/abs/2609.38024)**<br>
+  Jaewon Chu, Ji Soo Lee, **Jihwan Park**, Dohwan Ko, Jeehye Na, Seunghun Lee, Taehoon Lee, Minseo Yoon, Minseok Joo, Yunyang Xiong, Hyunwoo J. Kim
+
 * **<span class="venue-label">AAAI 2027</span> MuSe-HOI: Multimodal Scene Prompting for Efficient Zero-Shot Human-Object Interaction Detection**<br>
   Taehoon Song, **Jihwan Park**, Jinyoung Kim, Seungmin Yun, Hyunwoo J. Kim
 

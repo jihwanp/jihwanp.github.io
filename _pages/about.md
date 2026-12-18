@@ -36,11 +36,9 @@ I am currently exploring next-position opportunities. Please feel free to [get i
 **2026**
 
 * **December** <span style="font-weight: 600; color: #2f6f6d;">New preprint (Self-Improving Agents)</span>: [VideoFoundry](https://arxiv.org/abs/2612.26190) is now available on arXiv. [GitHub](https://github.com/mlvlab/VideoFoundry)
-* **December** Two papers have been accepted to ICLR 2027.
-* **December** Two papers have been accepted to AAAI 2027.
-* **October** <span style="font-weight: 600; color: #2f6f6d;">New preprint (3D Reconstruction)</span>: [RLSplat: Resource-Linear Budget Control for Feed-forward 3D Gaussian Splatting](https://arxiv.org/abs/2610.27712) is now available on arXiv.
-* **September** <span style="font-weight: 600; color: #2f6f6d;">New preprint (Agent Skills)</span>: [Retrieval-Augmented Skill Optimization via Cross-Harness Adaptation](https://arxiv.org/abs/2609.38024) is now available on arXiv.
-* **May** <span style="font-weight: 600; color: #2f6f6d;">New preprint</span>: [Mitigating State Aliasing in Vision-Language-Action Models via Inverse Dynamics Learning](https://arxiv.org/abs/2605.29577) is now available on arXiv.
+* **December** [RASO](https://arxiv.org/abs/2609.38024) (Self-Improving Agents) and [RLSplat](https://arxiv.org/abs/2610.27712) (3D Reconstruction) have been accepted to ICLR 2027.
+* **December** MuSe-HOI (Zero-Shot HOI Detection) and Hysteresis Parallel Decoding (Diffusion LLMs) have been accepted to AAAI 2027.
+* **May** <span style="font-weight: 600; color: #2f6f6d;">New preprint (Vision-Language-Action Models)</span>: [Mitigating State Aliasing in Vision-Language-Action Models via Inverse Dynamics Learning](https://arxiv.org/abs/2605.29577) is now available on arXiv.
 * **March** [RegFormer](https://arxiv.org/abs/2604.00507) has been accepted to CVPR 2026.
 * **January** [TransMiter](https://arxiv.org/abs/2508.08604) at AAAI 2026 <span class="presentation-badge">Oral</span>
 

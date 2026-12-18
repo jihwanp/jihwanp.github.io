@@ -35,6 +35,7 @@ I am currently exploring next-position opportunities. Please feel free to [get i
 
 **2026**
 
+* **December** <span style="font-weight: 600; color: #2f6f6d;">New preprint (Self-Improving Agents)</span>: [VideoFoundry](https://arxiv.org/abs/2612.26190) is now available on arXiv. [GitHub](https://github.com/mlvlab/VideoFoundry)
 * **December** Two papers have been accepted to ICLR 2027.
 * **December** Two papers have been accepted to AAAI 2027.
 * **October** <span style="font-weight: 600; color: #2f6f6d;">New preprint (3D Reconstruction)</span>: [RLSplat: Resource-Linear Budget Control for Feed-forward 3D Gaussian Splatting](https://arxiv.org/abs/2610.27712) is now available on arXiv.

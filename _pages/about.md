@@ -35,7 +35,7 @@ I am currently exploring next-position opportunities. Please feel free to [get i
 
 **2026**
 
-* **December** <span style="font-weight: 600; color: #2f6f6d;">New preprint (Self-Improving Agents)</span>: [VideoFoundry](https://arxiv.org/abs/2612.26190) is now available on arXiv. [GitHub](https://github.com/mlvlab/VideoFoundry)
+* **December** <span style="font-weight: 600; color: #2f6f6d;">New preprint (Self-Improving Agents)</span>: [VideoFoundry](https://arxiv.org/abs/2612.26190) is now available on arXiv. [Project Page](https://mlv.kaist.ac.kr/VideoFoundry/)
 * **December** [RASO](https://arxiv.org/abs/2609.38024) (Self-Improving Agents) and [RLSplat](https://arxiv.org/abs/2610.27712) (3D Reconstruction) have been accepted to ICLR 2027.
 * **December** MuSe-HOI (Zero-Shot HOI Detection) and Hysteresis Parallel Decoding (Diffusion LLMs) have been accepted to AAAI 2027.
 * **May** <span style="font-weight: 600; color: #2f6f6d;">New preprint (Vision-Language-Action Models)</span>: [Mitigating State Aliasing in Vision-Language-Action Models via Inverse Dynamics Learning](https://arxiv.org/abs/2605.29577) is now available on arXiv.

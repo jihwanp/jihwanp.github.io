@@ -15,8 +15,13 @@
 <div class="{{ include.type | default: "list" }}__item">
   <article class="archive__item{% if include.publication_listing %} publication-listing{% if post.figure %} publication-with-figure{% endif %}{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
     {% if include.publication_listing and post.figure %}
-      <a class="publication-figure" href="{{ base_path }}/images/{{ post.figure }}">
-        <img src="{{ base_path }}/images/{{ post.figure }}" alt="{{ post.figure_alt | default: post.title | escape }}" loading="lazy" decoding="async">
+      <a class="publication-figure{% if post.figure_video %} publication-figure--video{% endif %}" href="{% if post.figure_link %}{{ post.figure_link | escape }}{% else %}{{ base_path }}/images/{{ post.figure }}{% endif %}"{% if post.figure_video %} aria-label="{{ post.figure_alt | default: post.title | escape }} — view full teaser"{% endif %}>
+        {% if post.figure_video %}
+          <video autoplay muted loop playsinline preload="metadata" poster="{{ base_path }}/images/{{ post.figure }}" aria-hidden="true">
+            <source src="{{ base_path }}/images/{{ post.figure_video }}" type="video/mp4">
+          </video>
+        {% endif %}
+        <img{% if post.figure_video %} class="publication-figure-still"{% endif %} src="{{ base_path }}/images/{{ post.figure }}" alt="{{ post.figure_alt | default: post.title | escape }}" loading="lazy" decoding="async">
       </a>
       <div class="publication-figure-content">
     {% endif %}

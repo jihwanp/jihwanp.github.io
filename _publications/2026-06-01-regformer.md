@@ -1,7 +1,7 @@
 ---
 title: "RegFormer: Transferable Relational Grounding for Efficient Weakly-Supervised Human-Object Interaction Detection"
 collection: publications
-task: "HOI Detection"
+task: "Human-Object Interaction Detection"
 ml_domain: "Weakly Supervised Learning"
 category: conferences
 permalink: /publication/2026-regformer

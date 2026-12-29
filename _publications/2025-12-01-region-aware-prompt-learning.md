@@ -1,7 +1,7 @@
 ---
 title: "Visual Diversity and Region-aware Prompt Learning for Zero-shot HOI Detection"
 collection: publications
-task: "HOI Detection"
+task: "Human-Object Interaction Detection"
 ml_domain: "Zero-Shot Learning"
 category: conferences
 permalink: /publication/2025-region-aware-prompt-learning

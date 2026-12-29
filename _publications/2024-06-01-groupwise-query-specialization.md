@@ -3,8 +3,8 @@ title: "Groupwise Query Specialization and Quality-aware Multi-assignment for Tr
 collection: publications
 task: "Visual Relationship Detection"
 ml_domain: "Structured Prediction"
-figure: "publications/speaq-overview.png"
-figure_alt: "Groupwise query specialization and quality-aware multi-assignment overview"
+figure: "publications/speaq-figure6-qualitative.png"
+figure_alt: "SpeaQ qualitative visual relationship detection results on Visual Genome (Figure 6)"
 category: conferences
 permalink: /publication/2024-groupwise-query-specialization
 date: 2024-06-01

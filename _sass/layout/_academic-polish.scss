@@ -133,13 +133,21 @@ body { padding-bottom: 0 !important; margin-bottom: 0 !important; }
   border: 1px solid var(--global-border-color);
   border-radius: 6px;
   padding: 0.35em;
-  img {
+  img,
+  video {
     width: 100%;
     height: auto;
     max-height: 220px;
     object-fit: contain;
     display: block;
   }
+}
+
+.publication-figure--video .publication-figure-still { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .publication-figure--video video { display: none; }
+  .publication-figure--video .publication-figure-still { display: block; }
 }
 
 .publication-topics {

@@ -3,8 +3,8 @@ title: "Robust Multimodal 3D Object Detection via Modality-Agnostic Decoding and
 collection: publications
 task: "3D Object Detection"
 ml_domain: "Multimodal Learning"
-figure: "publications/meformer-figure2.png"
-figure_alt: "MEFormer architecture (Figure 2)"
+figure: "publications/meformer-figure4-qualitative.png"
+figure_alt: "MEFormer qualitative comparison for camera and LiDAR modalities (Figure 4)"
 category: preprints
 permalink: /publication/2024-robust-multimodal-3d-object-detection
 date: 2024-12-01

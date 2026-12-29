@@ -1,6 +1,10 @@
 ---
 title: "Super-class Guided Transformer for Zero-Shot Attribute Classification"
 collection: publications
+task: "Attribute Classification"
+ml_domain: "Zero-Shot Learning"
+figure: "publications/sugaformer-figure2.png"
+figure_alt: "SugaFormer model architecture (Figure 2)"
 category: conferences
 permalink: /publication/2025-super-class-guided-transformer
 date: 2025-02-01

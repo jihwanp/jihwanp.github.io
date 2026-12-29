@@ -1,6 +1,10 @@
 ---
 title: "Groupwise Query Specialization and Quality-aware Multi-assignment for Transformer-based Visual Relationship Detection"
 collection: publications
+task: "Visual Relationship Detection"
+ml_domain: "Structured Prediction"
+figure: "publications/speaq-overview.png"
+figure_alt: "Groupwise query specialization and quality-aware multi-assignment overview"
 category: conferences
 permalink: /publication/2024-groupwise-query-specialization
 date: 2024-06-01

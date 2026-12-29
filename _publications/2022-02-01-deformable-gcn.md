@@ -1,6 +1,10 @@
 ---
 title: "Deformable Graph Convolutional Networks"
 collection: publications
+task: "Node Classification"
+ml_domain: "Graph Learning"
+figure: "publications/deformable-gcn-figure1.png"
+figure_alt: "Deformable GCN and deformable graph convolution overview (Figure 1)"
 category: conferences
 permalink: /publication/2022-deformable-gcn
 date: 2022-02-01

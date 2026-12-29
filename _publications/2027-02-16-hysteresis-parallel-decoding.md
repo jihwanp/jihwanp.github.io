@@ -1,6 +1,8 @@
 ---
 title: "Hysteresis Parallel Decoding for Diffusion Large Language Models"
 collection: publications
+task: "Text Generation"
+ml_domain: "Efficient Inference"
 category: conferences
 permalink: /publication/2027-hysteresis-parallel-decoding
 date: 2027-02-16

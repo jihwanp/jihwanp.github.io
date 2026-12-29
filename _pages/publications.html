@@ -19,13 +19,13 @@ author_profile: true
       <h2>{{ category[1].title }}</h2><hr />
       {% for post in papers reversed %}
         {% capture publication_label %}{{ category[1].prefix }}{{ forloop.rindex }}{% endcapture %}
-        {% include archive-single.html publication_label=publication_label %}
+        {% include archive-single.html publication_label=publication_label publication_listing=true %}
       {% endfor %}
     {% endif %}
   {% endfor %}
 {% else %}
   {% for post in site.publications reversed %}
-    {% include archive-single.html %}
+    {% include archive-single.html publication_listing=true %}
   {% endfor %}
 {% endif %}
 

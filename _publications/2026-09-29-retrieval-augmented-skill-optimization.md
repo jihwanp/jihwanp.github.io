@@ -1,6 +1,10 @@
 ---
 title: "Retrieval-Augmented Skill Optimization via Cross-Harness Adaptation"
 collection: publications
+task: "Agent Skill Optimization"
+ml_domain: "Self-Improving Agents"
+figure: "publications/raso-figure2.png"
+figure_alt: "RASO skill initialization and update overview (Figure 2)"
 category: conferences
 permalink: /publication/2026-retrieval-augmented-skill-optimization
 date: 2027-04-26

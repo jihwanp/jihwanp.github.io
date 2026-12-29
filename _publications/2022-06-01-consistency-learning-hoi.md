@@ -1,6 +1,10 @@
 ---
 title: "Consistency Learning via Decoding Path Augmentation for Transformers in Human Object Interaction Detection"
 collection: publications
+task: "HOI Detection"
+ml_domain: "Consistency Learning"
+figure: "publications/cpc-figure3.png"
+figure_alt: "Cross-path consistency learning overview (Figure 3)"
 category: conferences
 permalink: /publication/2022-consistency-learning-hoi
 date: 2022-06-01

@@ -13,7 +13,13 @@
 {% endif %}
 
 <div class="{{ include.type | default: "list" }}__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+  <article class="archive__item{% if include.publication_listing %} publication-listing{% if post.figure %} publication-with-figure{% endif %}{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
+    {% if include.publication_listing and post.figure %}
+      <a class="publication-figure" href="{{ base_path }}/images/{{ post.figure }}">
+        <img src="{{ base_path }}/images/{{ post.figure }}" alt="{{ post.figure_alt | default: post.title | escape }}" loading="lazy" decoding="async">
+      </a>
+      <div class="publication-figure-content">
+    {% endif %}
     {% if include.type == "grid" and teaser %}
       <div class="archive__item-teaser">
         <img src=
@@ -70,6 +76,15 @@
       <p>{{ post.citation }}</p>
     {% endif %}
 
+    {% if include.publication_listing %}
+      {% if post.task or post.ml_domain %}
+        <div class="publication-topics">
+          {% if post.task %}<span class="publication-topic publication-topic--task">{{ post.task | escape }}</span>{% endif %}
+          {% if post.ml_domain %}<span class="publication-topic publication-topic--domain">{{ post.ml_domain | escape }}</span>{% endif %}
+        </div>
+      {% endif %}
+    {% endif %}
+
     {% if post.paperurl and post.slidesurl and post.bibtexurl %}
       <p><a href="{{ post.paperurl }}">Download Paper</a> | <a href="{{ post.slidesurl }}">Download Slides</a> | <a href="{{ post.bibtexurl }}">Download Bibtex</a></p>
     {% elsif post.paperurl and post.slidesurl %}
@@ -86,5 +101,8 @@
       <p><a href="{{ post.bibtexurl }}">Download Bibtex</a></p>
     {% endif %}
 
+    {% if include.publication_listing and post.figure %}
+      </div>
+    {% endif %}
   </article>
 </div>

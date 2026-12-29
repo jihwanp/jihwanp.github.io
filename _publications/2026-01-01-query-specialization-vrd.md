@@ -1,6 +1,10 @@
 ---
 title: "Improved Query Specialization for Transformer-based Visual Relationship Detection"
 collection: publications
+task: "Visual Relationship Detection"
+ml_domain: "Structured Prediction"
+figure: "publications/speaqplus-overview.png"
+figure_alt: "SpeaQ+ query specialization and multi-assignment overview"
 category: manuscripts
 permalink: /publication/2026-query-specialization-vrd
 date: 2026-01-01

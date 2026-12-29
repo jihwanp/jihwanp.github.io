@@ -1,6 +1,10 @@
 ---
 title: "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation"
 collection: publications
+task: "Video Question Answering"
+ml_domain: "Self-Improving Agents"
+figure: "publications/videofoundry-figure2.png"
+figure_alt: "VideoFoundry data collection and annotation overview (Figure 2)"
 category: underreview
 permalink: /publication/2026-videofoundry
 date: 2026-12-16

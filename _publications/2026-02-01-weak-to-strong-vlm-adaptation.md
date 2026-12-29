@@ -1,6 +1,10 @@
 ---
 title: "Transferable Model-agnostic Vision-Language Model Adaptation for Efficient Weak-to-Strong Generalization"
 collection: publications
+task: "Visual Recognition"
+ml_domain: "Transfer Learning"
+figure: "publications/transmiter-figure2.png"
+figure_alt: "TransMiter overall pipeline (Figure 2)"
 category: conferences
 permalink: /publication/2026-weak-to-strong-vlm-adaptation
 date: 2026-02-01

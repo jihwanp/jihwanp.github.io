@@ -29,7 +29,7 @@ I am currently exploring next-position opportunities. Please feel free to [get i
 
 ## News
 
-<div class="news-list" markdown="1">
+<div class="news-list" role="region" aria-labelledby="news" tabindex="0" markdown="1">
 
 **Highlight** · [RegFormer](https://arxiv.org/abs/2604.00507) received a <span class="award-badge"><span aria-hidden="true">★</span> Compute Gold Star</span>.
 
